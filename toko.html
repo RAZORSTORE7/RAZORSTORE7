@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FJ Store Official</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(255,252,248,.93),rgba(255,252,248,.93)),
+    url("latarbelakang.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#2d2d2d;
+
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+nav{
+
+    width:100%;
+
+    position:sticky;
+    top:0;
+
+    z-index:999;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,.90);
+
+    border-bottom:1px solid #ececec;
+
+}
+
+.nav-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:800;
+
+    color:#6F4E37;
+
+    letter-spacing:1px;
+
+}
+
+.nav-right{
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:center;
+
+}
+
+.nav-btn{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:11px 18px;
+
+    border-radius:12px;
+
+    background:#6F4E37;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-2px);
+
+    background:#5b3e2d;
+
+}
+
+/* ===========================
+        CONTAINER
+=========================== */
+
+.container{
+
+    width:92%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+        HERO
+=========================== */
+
+.hero{
+
+    margin-top:45px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:45px;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,.06);
+
+    animation:fadeUp .8s ease;
+
+}
+
+.hero h1{
+
+    font-size:40px;
+
+    color:#6F4E37;
+
+    margin-bottom:10px;
+
+}
+
+.hero p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    max-width:700px;
+
+}
+
+.username-box{
+
+    margin-top:20px;
+
+    display:inline-block;
+
+    background:#F7F2EC;
+
+    color:#6F4E37;
+
+    padding:12px 18px;
+
+    border-radius:14px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+        SECTION TITLE
+=========================== */
+
+.title{
+
+    margin-top:45px;
+
+    margin-bottom:22px;
+
+    font-size:30px;
+
+    color:#6F4E37;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+        ANIMATION
+=========================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+        MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.hero{
+
+padding:28px;
+
+border-radius:22px;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+.logo{
+
+font-size:24px;
+
+}
+
+.nav-container{
+
+padding:14px;
+
+}
+
+.nav-btn{
+
+padding:10px 14px;
+font-size:14px;
+
+}
+
+.title{
+
+font-size:24px;
+
+}
+
+}
+
+.product-card{
+
+margin-top:20px;
+
+background:white;
+
+border-radius:25px;
+
+padding:25px;
+
+display:flex;
+
+gap:35px;
+
+align-items:center;
+
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+}
+
+.product-image{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.product-image img{
+
+width:100%;
+max-width:300px;
+
+border-radius:20px;
+
+}
+
+.product-detail{
+
+flex:1.3;
+
+}
+
+.badge-group{
+
+display:flex;
+
+gap:10px;
+
+margin-bottom:15px;
+
+flex-wrap:wrap;
+
+}
+
+.badge{
+
+padding:8px 14px;
+
+border-radius:30px;
+
+font-size:14px;
+
+font-weight:bold;
+
+}
+
+.ready{
+
+background:#dff7e4;
+
+color:#168a3b;
+
+}
+
+.premium{
+
+background:#fff3d4;
+
+color:#ad7800;
+
+}
+
+.product-title{
+
+font-size:30px;
+
+margin-bottom:10px;
+
+color:#6F4E37;
+
+}
+
+.rating{
+
+font-size:18px;
+
+margin-bottom:10px;
+
+}
+
+.rating span{
+
+color:#666;
+
+font-size:15px;
+
+}
+
+.price{
+
+font-size:34px;
+
+font-weight:bold;
+
+color:#6F4E37;
+
+margin-bottom:15px;
+
+}
+
+.description{
+
+line-height:2;
+
+color:#555;
+
+margin-bottom:25px;
+
+}
+
+.wa-btn{
+
+display:inline-block;
+
+padding:14px 24px;
+
+background:#25D366;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:14px;
+
+font-weight:bold;
+
+transition:.25s;
+
+}
+
+.wa-btn:hover{
+
+transform:translateY(-2px);
+
+}
+
+.info-card{
+
+margin-top:30px;
+
+background:white;
+
+padding:25px;
+
+border-radius:22px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+
+}
+
+.info-card h3{
+
+margin-bottom:15px;
+
+color:#6F4E37;
+
+}
+
+.info-card ol{
+
+padding-left:22px;
+
+line-height:2;
+
+}
+
+.chat-admin{
+
+display:inline-block;
+
+margin-top:20px;
+
+background:#6F4E37;
+
+padding:12px 20px;
+
+border-radius:12px;
+
+color:white;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+@media(max-width:900px){
+
+.product-card{
+
+flex-direction:column;
+
+}
+
+.product-title{
+
+font-size:25px;
+
+}
+
+.price{
+
+font-size:28px;
+
+}
+}
+
+.button-group{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:15px;
+
+}
+
+.dark-mode{
+    background:#1f1f1f !important;
+    color:white;
+}
+
+.dark-mode nav,
+.dark-mode .hero,
+.dark-mode .product-card,
+.dark-mode .info-card{
+    background:#2b2b2b !important;
+    color:white;
+}
+
+.dark-mode p,
+.dark-mode li,
+.dark-mode span{
+    color:#dddddd !important;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode .logo,
+.dark-mode .product-title{
+    color:#f5d2a8 !important;
+}
+
+.dark-mode .username-box{
+    background:#3a3a3a !important;
+    color:#f5d2a8 !important;
+}
+
+.dark-mode .nav-btn{
+    background:#8b5e3c !important;
+    color:white !important;
+}
+
+.dark-mode .chat-admin{
+    background:#8b5e3c !important;
+}
+
+.dark-mode .wa-btn{
+    background:#25D366 !important;
+    color:white !important;
+}
+
+.dark-mode .badge.ready{
+    background:#245a35 !important;
+    color:#bdf5c8 !important;
+}
+
+.dark-mode .badge.premium{
+    background:#6b5420 !important;
+    color:#ffe39a !important;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="nav-container">
+
+<div class="logo">
+FJ Store
+</div>
+
+<div class="nav-right">
+
+<button class="nav-btn" onclick="window.location.href='index.html'">
+Beranda
+</button>
+
+<button class="nav-btn" id="darkBtn">
+Dark Mode
+</button>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="container">
+
+<section class="hero">
+
+<h1>
+Selamat Datang,
+<span id="username">User</span> 👋
+</h1>
+
+<p>
+
+Terima kasih telah mengunjungi FJ Store Official.
+
+Kami menyediakan produk pilihan dengan kualitas terbaik dan pelayanan yang cepat.
+
+</p>
+
+<div class="username-box">
+
+Login sebagai :
+<b id="username2">User</b>
+
+</div>
+
+</section>
+
+<h2 class="title">
+Produk Pilihan
+</h2>
+
+<!-- =========================
+        KARTU PRODUK
+========================= -->
+
+<div class="product-card">
+
+    <!-- FOTO PRODUK -->
+
+    <div class="product-image">
+
+        <img src="hoodie.jpg" alt="Hoodie FJ Store">
+
+    </div>
+
+    <!-- DETAIL PRODUK -->
+
+    <div class="product-detail">
+
+        <div class="badge-group">
+
+            <span class="badge ready">
+                ✅ Ready Stock
+            </span>
+
+            <span class="badge premium">
+                ⭐ Premium
+            </span>
+
+        </div>
+
+        <h2 class="product-title">
+            Hoodie Holigans Premium
+        </h2>
+
+        <div class="rating">
+
+            ⭐⭐⭐⭐⭐
+            <span>(4.9 / 5)</span>
+
+        </div>
+
+        <div class="price">
+            Rp 225.920
+        </div>
+
+        <div class="description">
+
+            • Bahan fleece premium lembut dan hangat<br>
+
+            • Rubber patch Velcro di lengan kiri<br>
+
+            • Sablon plastisol High Density (timbul)<br>
+
+            • Regular fit & kantong kangaroo<br>
+
+            • Size tersedia S - M
+
+        </div>
+
+        <div class="button-group">
+
+            <a
+            href="https://wa.me/6287758412915?text=Halo%20Admin,%20saya%20ingin%20memesan%20Hoodie%20Holigans"
+            target="_blank"
+            class="wa-btn">
+
+            💬 Pesan via WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+      CARA ORDER
+========================= -->
+
+<div class="info-card">
+
+<h3>
+📦 Cara Order
+</h3>
+
+<ol>
+
+<li>Pilih produk yang diinginkan.</li>
+
+<li>Klik tombol "Pesan via WhatsApp".</li>
+
+<li>Kirim ukuran dan alamat lengkap.</li>
+
+<li>Tunggu konfirmasi admin.</li>
+
+<li>Pesanan diproses dan dikirim.</li>
+
+</ol>
+
+<a
+href="https://wa.me/6287758412915"
+target="_blank"
+class="chat-admin">
+
+💬 Chat Admin
+
+</a>
+
+</div>
+
+<!-- =========================
+      JAM KERJA
+========================= -->
+
+<div class="info-card">
+
+<h3>
+🕒 Jam Kerja Toko
+</h3>
+
+<p>
+
+Senin - Jumat :
+09.00 - 21.00 WIB
+
+</p>
+
+<p>
+
+Sabtu - Minggu :
+10.00 - 20.00 WIB
+
+</p>
+
+</div>
+
+<!--
+========================
+
+Bagian 2 akan dimulai dari sini.
+
+========================
+-->
+
+</div>
+
+<script>
+
+const nama=localStorage.getItem("fj_username");
+
+if(nama){
+
+document.getElementById("username").innerHTML=nama;
+document.getElementById("username2").innerHTML=nama;
+
+}else{
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+<script>
+// DARK MODE
+
+const darkBtn = document.getElementById("darkBtn");
+
+darkBtn.onclick = function(){
+
+    document.body.classList.toggle("dark-mode");
+
+};
+</script>
+
+</body>
+</html>

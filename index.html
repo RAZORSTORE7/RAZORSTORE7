@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FJ Store Official</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.82)),
+    url("latarbelakang.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+}
+
+/* Card */
+
+.login-card{
+
+    width:100%;
+    max-width:520px;
+
+    background:#ffffff;
+
+    border-radius:28px;
+
+    padding:45px 35px;
+
+    box-shadow:
+    0 15px 45px rgba(0,0,0,.08);
+
+    text-align:center;
+
+    animation:fadeUp .8s ease;
+
+    border:1px solid #eee;
+
+}
+
+/* Logo */
+
+.logo{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:#6F4E37;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:auto;
+
+    font-size:34px;
+    font-weight:bold;
+
+    margin-bottom:22px;
+
+}
+
+h1{
+
+    color:#6F4E37;
+    font-size:34px;
+    margin-bottom:8px;
+
+}
+
+.subtitle{
+
+    color:#777;
+    font-size:15px;
+    margin-bottom:35px;
+
+}
+
+.input-box{
+
+    width:100%;
+    margin-bottom:18px;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    border:1px solid #ddd;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+.input-box input:focus{
+
+    border-color:#A67C52;
+
+    box-shadow:0 0 0 3px rgba(166,124,82,.15);
+
+}
+
+.login-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    background:#6F4E37;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    transition:.25s;
+
+}
+
+.login-btn:hover{
+
+    background:#5b3e2c;
+
+}
+
+.note{
+
+    margin-top:22px;
+
+    color:#888;
+
+    font-size:13px;
+
+}
+
+/* Fade */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+.login-card{
+
+padding:35px 22px;
+
+}
+
+h1{
+
+font-size:28px;
+
+}
+
+.logo{
+
+width:75px;
+height:75px;
+font-size:28px;
+
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="login-card">
+
+    <div class="logo">
+        FJ
+    </div>
+
+    <h1>FJ Store Official</h1>
+
+    <div class="subtitle">
+        Selamat datang di Official Store.<br>
+        Silakan masukkan username untuk melanjutkan.
+    </div>
+
+    <div class="input-box">
+        <input
+        type="text"
+        id="username"
+        placeholder="Masukkan username...">
+    </div>
+
+    <button class="login-btn" onclick="masukToko()">
+        Masuk ke Toko
+    </button>
+
+    <div class="note">
+        © 2026 FJ Store Official
+    </div>
+
+</div>
+
+<script>
+
+function masukToko(){
+
+    let username=document.getElementById("username").value.trim();
+
+    if(username===""){
+
+        alert("Silakan masukkan username terlebih dahulu.");
+        return;
+
+    }
+
+    localStorage.setItem("fj_username",username);
+
+    window.location.href="toko.html";
+
+}
+
+</script>
+
+</body>
+</html>
